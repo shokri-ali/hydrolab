@@ -1,0 +1,6 @@
+[package]
+name = "hydrolab"
+version = "0.1.0"
+edition = "2021"
+description = "Groundwater modelling library (placeholder)"
+license = "MIT"
